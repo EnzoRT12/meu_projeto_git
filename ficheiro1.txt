@@ -1,0 +1,11 @@
+
+ALTERAÇÕES EFECTUADAS NO BRANCH
+'NOVAFEATURE'
+
+Este é o exemplo de um ficheiro de texto...
+
+Alterações 
+
+Mais alterações
+
+ALTERAÇÃO EM MASTER
